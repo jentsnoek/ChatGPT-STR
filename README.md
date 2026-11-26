@@ -1,0 +1,2 @@
+# ChatGPT-STR
+chatgpt-themes
